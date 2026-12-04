@@ -1,0 +1,21 @@
+# Measurable verbs allowed at the start of a learning objective (20).
+identify
+list
+describe
+explain
+name
+state
+select
+measure
+read
+record
+apply
+demonstrate
+inspect
+compare
+calculate
+label
+test
+diagnose
+sort
+perform

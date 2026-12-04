@@ -1,0 +1,35 @@
+tool_id,name,spec,qty_per_group,safety_note,lesson_ids
+T-001,Safety glasses,"side shields, one pair per learner",4,Wear for every lab step. Replace scratched glasses.,02;03;04;05;06;08;09;12
+T-002,Light work gloves,"snug fit, no loose cuffs",4,Take them off near rotating parts and for meter work.,03;04;05
+T-003,Steel rule,"300 mm, metric and inch scales",2,Edges are sharp. Hold the rule flat on the work.,02;06
+T-004,Dial caliper,"150 mm range, 0.02 mm per dial mark",2,Keep the jaws clean. Do not use it as a pry tool.,02;05
+T-005,Combination wrench set,"metric, 8 mm to 19 mm",1,Pull the wrench toward you. Do not add a pipe extension.,02;03
+T-006,Hex key set,"metric, 2 mm to 10 mm",1,Use the full length of the key. Do not hit the key.,02;03
+T-007,Screwdriver set,"slotted and cross-head, four sizes",1,Keep the hand behind the tip. Clamp small parts.,02
+T-008,Click torque wrench,"low range, example units only",1,Do not use it to loosen. Set it to its lowest value after use.,03
+T-009,Fastener practice board,"test plate with tapped holes, bolts, nuts, washers",2,Do not use damaged threads.,03
+T-010,Thread pitch gauge,metric leaves,1,Leaves are thin. Handle with care.,03
+T-011,Hand grease gun,with a training grease cartridge,1,Wipe the fitting first. Do not use a damaged nozzle.,04
+T-012,Oil can with hand pump,"light machine oil, labeled",1,Use over a drip tray. Wipe up spills at once.,04
+T-013,Lint-free shop wipes,one box,1,Put used wipes in the closed waste bin.,04;05
+T-014,Drip tray,holds a full oil can,2,Keep it under the work. Empty it only as the instructor shows.,04
+T-015,Training bearing set,"new and worn ball bearings, labeled",1,Never spin a bearing with air. Turn it by hand only.,05
+T-016,Shaft and bearing hand trainer,"one shaft, two bearing blocks, hand-turn only",1,Turn by hand only. Keep fingers away from the shaft ends.,04;05
+T-017,Straightedge,"300 mm, steel",1,Edges are sharp. Hold it with the flat side down.,06
+T-018,Belt and chain hand trainer,"guarded, hand wheel, no motor",1,Keep fingers out of the belt and chain path. Turn by the hand wheel only.,06
+T-019,Belt tension gauge,simple deflection type,1,Take it off the belt before you turn the trainer.,06
+T-020,Coupling hand trainer,"two shafts and a flexible coupling, hand-turn only",1,Keep fingers out of the coupling gap.,06
+T-021,Feeler gauge set,metric leaves,1,Never force a leaf into a gap. Leaves are thin.,06
+T-022,Digital multimeter,"DC volts, DC current, continuity",2,Use only on the 24 V DC trainer. Check the leads before each use.,08;09;12
+T-023,24 V DC trainer,"current-limited, fused supply with a panel",1,The supply stays at 24 V DC or less. Switch it off before you change any lead.,08;09
+T-024,Insulated test leads,"short, with shrouded plugs",2,Check for cracks first. Replace damaged leads.,08;09;12
+T-025,Inductive proximity sensor,"24 V DC, on a trainer mount, 4 mm range",1,Wire it only with the supply switched off.,09
+T-026,Limit switch,"trainer mounted, 24 V DC rated contacts",1,Keep fingers out of the lever path.,09
+T-027,Photoelectric sensor,"24 V DC, on a trainer mount",1,Wire it only with the supply switched off. Do not look into the beam from close range.,09
+T-028,Push button and lamp panel,24 V DC,1,Wire it only with the supply switched off.,09
+T-029,24 V DC trainer with fault-insert switches,"sealed fault switches, numbered test points",1,Only the instructor sets and clears faults.,12
+T-030,Printed trainer schematic,one sheet per group,4,Paper edges can cut. Keep the sheet dry.,08;12
+T-031,Work record forms,printed sheets,8,Write with a pen. Keep the forms away from the trainer.,12
+T-032,Inspection torch,battery powered,1,Do not shine it in anyone's eyes.,05;12
+T-033,Marker pen and plain tags,for marking parts only,1,These tags mark parts. They are not lockout tags.,03;12
+T-034,Parts tray,for small parts,2,Keep it away from the table edge.,02;03

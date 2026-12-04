@@ -1,0 +1,8 @@
+tool_id,name,spec,qty_per_group,safety_note,lesson_ids
+T-001,Safety glasses,"side shields, one pair per learner",4,Wear for every lab step. Replace scratched glasses.,02
+T-002,Steel rule,"300 mm, metric and inch scales",2,Edges are sharp. Hold the rule flat on the work.,02
+T-003,Dial caliper,"150 mm range, 0.02 mm per dial mark",2,Keep the jaws clean. Do not use it as a pry tool.,02
+T-004,Combination wrench set,"metric, 8 mm to 19 mm",1,Pull the wrench toward you. Do not add a pipe extension.,02
+T-005,Hex key set,"metric, 2 mm to 10 mm",1,Use the full length of the key. Do not hit the key.,02
+T-006,Screwdriver set,"slotted and cross-head, four sizes",1,Keep the hand behind the tip. Clamp small parts.,02
+T-007,Parts tray,for small parts,2,Keep it away from the table edge.,02
