@@ -2,6 +2,8 @@ DRAFT. Not reviewed by an instructor. Not a credential. Hands-on labs use hand t
 
 # industrial-maintenance-course
 
+[![ci](https://github.com/andrew-myers-collab/industrial-maintenance-course/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/industrial-maintenance-course/actions/workflows/ci.yml)
+
 Community programs need a free, plain-language course that introduces industrial maintenance. This repository holds a 12-lesson course with 8 labs, 12 quizzes with answer keys, a glossary, an instructor guide, and a master tools list. A Python linter checks the structure, the safety content, the tools and parts list, and the link from each learning objective to a lesson and a quiz question. The repository is PRIVATE until an instructor reviews the lessons and the safety content.
 
 ## Quick start
